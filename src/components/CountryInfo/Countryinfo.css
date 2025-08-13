@@ -1,0 +1,16 @@
+.nav-bottm{
+display: flex;
+
+}
+
+.c-name{
+font-size: 30px;
+}
+
+.Card-all{
+    display: flex;
+
+    gap: 20px;
+font-family: sans-serif;
+font-size: 20px;
+}

@@ -1,0 +1,61 @@
+
+
+
+  .element {
+    padding: 0.75rem;             
+    background-color: #374151;     
+    border-radius: 1rem;            
+    transition: transform 200ms ease-in-out; 
+    transform-origin: center;      
+    display: inline-block;
+  }
+  
+  .element:hover {
+    transform: scale(1.1);        
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 
+                0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+  
+  .element {
+    will-change: transform;        
+    backface-visibility: hidden;   
+  }
+
+
+
+  .responsive-image {
+    width: 240px;
+    height: 150px;
+    object-fit: contain;
+    cursor: pointer;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    aspect-ratio: 240 / 150;
+  }
+  
+  .responsive-image:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+  }
+  
+  @supports not (object-fit: contain) {
+    .responsive-image {
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  }
+
+  .card-info {
+    max-width: 350px;
+    color: white;
+    text-align: center;
+  }
+
+
+  .element {
+    max-width: 320px; 
+    font-size: 24px; 
+    font-weight: 500;
+  }
